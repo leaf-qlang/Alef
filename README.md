@@ -8,4 +8,4 @@ Choosing Physlib reflects Alef’s aim to reuse and contribute to shared foundat
 
 Alef’s development will start with representing the complete set of quantum gates supported by Leaf and defining a circuit representation with semantics expressed using QuantumInfo’s operators and channels.
 
-Status: waiting for completion of Idris2 DSL in [Leaf](https://github.com/leaf-qlang/Leaf), which will be used to represent quantum programs in a form that Lean can build upon, hopefully during January 2027.
+**Status:** waiting for completion of the first version of the Idris2 DSL in [Leaf](https://github.com/leaf-qlang/Leaf), which will be used to represent quantum programs in a form that Lean can build upon, hopefully during January 2027.
